@@ -30,3 +30,7 @@ Once the public URL is set, link to this page from the Software section of the m
 ## Asset credits
 
 Platform icons are from [Devicon](https://github.com/devicons/devicon) under the [MIT license](public/platforms/LICENSE). The programmer photograph is from [XGecu's T48 listings](https://xgecu.myshopify.com/collections/xgecu-t48-tl866ii-3g-programmer).
+
+## Languages
+
+The landing page is available in English at `/` and in Ukrainian at `/uk`; `/en` redirects to `/`. On the first visit to `/`, the browser’s preferred supported language is selected using `Accept-Language`; the language switch saves the choice in a cookie. Translations and localized metadata are stored in `src/app/dictionaries/en.json` and `src/app/dictionaries/uk.json`. Keep both dictionaries in sync when changing the copy.

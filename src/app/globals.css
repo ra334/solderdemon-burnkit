@@ -111,3 +111,7 @@ section[id] { scroll-margin-top: 1rem; }
   .platform-list li { gap: .75rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.language-switch { display: flex; gap: .25rem; font-family: var(--mono); font-size: .875rem; }
+.language-switch a { padding: .4rem .55rem; border: 1px solid transparent; border-radius: 4px; color: var(--muted); cursor: pointer; }
+.language-switch a[aria-current="page"] { border-color: var(--accent); color: var(--text); }
