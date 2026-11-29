@@ -31,7 +31,7 @@
   "Logic test of a 7400 with four failing vectors and pins 3 and 8 marked on the socket": "Тест логічної мікросхеми 7400 із чотирма невдалими векторами та позначеними на панельці виводами 3 і 8",
   "language": "Мова",
   "downloadFor": "Завантажити для {name}",
-  "contactPrompt": "Щось не працює або маєте побажання? Напишіть нам:",
+  "contactPrompt": "Помилки та побажання",
   "XGecu T48. Catalog entries include package variants.": "XGecu T48. Записи каталогу, враховуючи варіанти корпусів.",
   "Read": "Читання",
   "Program": "Запис",
@@ -44,5 +44,6 @@
   "NVRAM, FRAM": "NVRAM, FRAM",
   "metaTitle": "BurnKit: програмування мікросхем для XGecu T48",
   "metaDescription": "Зчитуйте, програмуйте, перевіряйте та тестуйте мікросхеми з XGecu T48. BurnKit — настільний застосунок від SolderDemon.",
-  "Setup steps and release notes": "Кроки налаштування й опис випуску"
+  "Setup steps and release notes": "Кроки налаштування й опис випуску",
+  "Source code": "Вихідний код"
 }

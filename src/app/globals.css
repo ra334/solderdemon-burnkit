@@ -81,12 +81,13 @@ td.none { color: #6f7683; }
 .platform-list strong { font-size: 1.2rem; }
 .platform-list li { padding-block: .75rem; }
 
-.footer { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1rem 3rem; padding-block: 2.5rem; }
-.footer-text { display: grid; gap: .5rem; justify-self: end; text-align: right; }
-.footer p { color: var(--muted); font-size: .875rem; }
-.footer .contact { color: var(--text); font-size: 1rem; }
-.contact a { display: inline-block; padding-block: .4rem; }
-.footer p a { color: var(--text); text-decoration: underline; text-underline-offset: .2em; }
+/* Same columns as .downloads-inner, so the groups line up with the download list. */
+.footer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; gap: 2rem 4rem; padding-block: 3rem; font-size: .9375rem; }
+.footer-groups { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 2rem; }
+.footer-brand, .footer-group { display: grid; justify-items: start; }
+.footer-brand > a:last-child, .footer-group p { color: var(--muted); }
+.footer-group a, .footer-brand > a:last-child { padding-block: .3rem; overflow-wrap: anywhere; }
+.footer-group a:hover, .footer-brand > a:last-child:hover { color: var(--accent); }
 
 @media (max-width: 1040px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
@@ -94,7 +95,6 @@ td.none { color: #6f7683; }
 }
 @media (max-width: 800px) {
   .features, .gallery, .downloads-inner, .footer { grid-template-columns: minmax(0, 1fr); }
-  .footer-text { justify-self: start; text-align: left; }
 }
 @media (max-width: 520px) {
   .shell { width: calc(100% - 2rem); }

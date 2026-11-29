@@ -129,10 +129,20 @@ export default async function Landing({ language }: { language: Locale }) {
       </main>
 
       <footer className="shell footer">
-        <a className="brand" href="#main"><Flame />BurnKit</a>
-        <div className="footer-text">
-          <p className="contact">{t("contactPrompt")} <a href={`mailto:${supportEmail}?subject=BurnKit`}>{supportEmail}</a></p>
-          <p><a href="https://solderdemon.com">SolderDemon</a> · <a href={repository}>GitHub</a> · <a href="https://github.com/Arcturus808/minipro-rs">minipro-core</a></p>
+        <div className="footer-brand">
+          <a className="brand" href="#main"><Flame />BurnKit</a>
+          <a href="https://solderdemon.com">by SolderDemon</a>
+        </div>
+        <div className="footer-groups">
+          <div className="footer-group">
+            <p>{t("contactPrompt")}</p>
+            <a href={`mailto:${supportEmail}?subject=BurnKit`}>{supportEmail}</a>
+          </div>
+          <div className="footer-group">
+            <p>{t("Source code")}</p>
+            <a href={repository}>GitHub</a>
+            <a href="https://github.com/Arcturus808/minipro-rs">minipro-core</a>
+          </div>
         </div>
       </footer>
     </>

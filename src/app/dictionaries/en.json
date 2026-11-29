@@ -31,7 +31,7 @@
   "Logic test of a 7400 with four failing vectors and pins 3 and 8 marked on the socket": "Logic test of a 7400 with four failing vectors and pins 3 and 8 marked on the socket",
   "language": "Language",
   "downloadFor": "Download for {name}",
-  "contactPrompt": "Found a problem or have a suggestion? Email us:",
+  "contactPrompt": "Bugs and suggestions",
   "XGecu T48. Catalog entries include package variants.": "XGecu T48. Catalog entries include package variants.",
   "Read": "Read",
   "Program": "Program",
@@ -44,5 +44,6 @@
   "NVRAM, FRAM": "NVRAM, FRAM",
   "metaTitle": "BurnKit: chip programming for the XGecu T48",
   "metaDescription": "Read, program, verify, and test chips with the XGecu T48. BurnKit is a desktop app from SolderDemon.",
-  "Setup steps and release notes": "Setup steps and release notes"
+  "Setup steps and release notes": "Setup steps and release notes",
+  "Source code": "Source code"
 }
