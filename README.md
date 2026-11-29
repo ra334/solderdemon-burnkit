@@ -11,15 +11,15 @@ Open http://localhost:3000. Run `npm run lint` and `npm run build` before deploy
 
 ## Release downloads
 
-Publish installers in [BurnKit Releases](https://github.com/solderdemon/BurnKit/releases). In `src/app/burnkit.ts`, set each platform's `asset` to the exact uploaded filename. The platform button appears as soon as its entry is configured and points to GitHub's `releases/latest/download/<asset>` URL. Keep those filenames stable across releases, or update the config when an asset name changes. The release must be marked latest on GitHub. If a platform needs separate builds for different architectures, give each build its own entry with a unique label, such as “macOS (Apple silicon)”.
+The download buttons point to the assets of one [BurnKit release](https://github.com/solderdemon/BurnKit/releases). After publishing a new release, update `version` in `src/app/burnkit.ts`; the asset names follow `BurnKit_<version>_<file>`. If the set of builds or their names change, update `platforms` in the same file.
 
-## Chip support
+## Compatibility
 
-The support list in `src/app/burnkit.ts` mirrors the Status section of the BurnKit README. Update both together.
+The counts in `src/app/burnkit.ts` come from BurnKit's T48 catalog: for each chip category, the entries whose support allows Read and Program. Count them again when the support rules change.
 
 ## Screenshots
 
-The images in `public/screenshots/` come from BurnKit's demo mode (`http://localhost:1420/?demo=1`) in dark theme at 1280 × 800, 2x scale. The demo control bar is hidden; the status bar keeps "firmware demo" and the page states that the captures are from demo mode. Capture them again when the app's interface changes.
+The images in `public/screenshots/` come from BurnKit's demo mode (`http://localhost:1420/?demo=1`) in dark theme at 1280 × 800 (920 × 600 for the logic test), 2x scale. The demo control bar is hidden; the status bar keeps "firmware demo". Capture them again when the app's interface changes.
 
 ## Metadata and site link
 
